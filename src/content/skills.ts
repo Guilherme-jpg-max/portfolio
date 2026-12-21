@@ -26,6 +26,7 @@ export const skillGroups: SkillGroup[] = [
       "MySQL",
       "SQLite",
       "MongoDB",
+      "Cloudflare D1",
       "Dapper",
       "REST APIs",
       "Cloudflare Workers",
