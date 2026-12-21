@@ -4,8 +4,7 @@ const WHATSAPP_GREETING = "Olá, vi seu portfólio e gostaria de falar sobre uma
 export const profile = {
   name: "Guilherme Carlos",
   fullName: "Guilherme Carlos Sousa da Silva",
-  headline:
-    "Desenvolvedor Full Stack Jr · C# · .NET · React · TypeScript · SQL Server · PostgreSQL",
+  headline: "Desenvolvedor Full Stack Jr · Python · C# · .NET · React · TypeScript · PostgreSQL",
   phone: "(88) 92171-5211",
   email: "guilhermecarlostrabalho@gmail.com",
   location: "Crato, Ceará, Brasil",

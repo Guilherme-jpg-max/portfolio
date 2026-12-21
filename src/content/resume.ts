@@ -1,43 +1,38 @@
 import type { Education, Experience, ResumeProject } from "./types";
 
 export const summary =
-  "Estudante do 7º semestre de Sistemas de Informação no IFCE, com propósito de construir soluções de software que resolvam problemas reais de negócio. Atuei recentemente como Desenvolvedor Full Stack na Box3 Software, trabalhando com C#, .NET e React/TypeScript no desenvolvimento de sistemas desde o levantamento de requisitos com usuários finais até a entrega de funcionalidades do back-end ao front-end. Antes disso, atuei como Tutor de Programação na Kodland Brasil, ensinando lógica de programação e Python. Tenho também uma trajetória anterior em atendimento ao cliente e gestão administrativa, que me deu uma base sólida em comunicação, resolução de conflitos e organização. Busco novas oportunidades para continuar crescendo como desenvolvedor full stack em times que valorizem código bem estruturado, aprendizado constante e colaboração.";
+  "Desenvolvedor Full Stack Jr e estudante de Sistemas de Informação no IFCE, motivado pela resolução de problemas e pela criação de soluções que resolvam problemas reais de negócio. Atuei como Desenvolvedor Full Stack na Box3 Software, trabalhando com C#, .NET e React/TypeScript desde o levantamento de requisitos com usuários finais até a entrega de funcionalidades do back-end ao front-end. Como freelancer, desenvolvi o sistema de gestão financeira da Maria Pitanga, que saiu de MVP para a operação do negócio. Antes disso, fui Tutor de Programação na Kodland Brasil, ensinando lógica de programação e Python, e tenho uma trajetória em atendimento ao cliente e gestão administrativa que me deu base sólida em comunicação, resolução de conflitos e organização. Busco constantemente aprender e escrever código eficiente, em times que valorizem colaboração e código bem estruturado.";
 
 export const stack: Record<string, string[]> = {
   "back-end": [
     "C#",
     ".NET (Core/Framework)",
+    "Node.js",
+    "Python",
     "Entity Framework",
-    "Node.js/Express",
-    "Hono",
-    "REST APIs",
     "Dapper",
+    "Hono",
   ],
   "front-end": ["React", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS"],
-  "banco de dados": [
-    "SQL Server",
-    "PostgreSQL",
-    "MySQL",
-    "SQLite",
-    "MongoDB",
-    "Otimização de queries",
-  ],
-  ferramentas: ["Git/GitHub", "Versionamento de código", "Cloudflare Workers", "Axios"],
+  "banco de dados": ["PostgreSQL", "MySQL", "SQLite", "Cloudflare D1", "Otimização de queries"],
+  "apis e ferramentas": ["REST APIs", "Axios", "Git/GitHub", "Cloudflare Workers"],
 };
 
 export const experiences: Experience[] = [
   {
     id: "maria-pitanga",
-    role: "Desenvolvedor Freelancer",
+    role: "Desenvolvedor Full Stack",
     company: "Maria Pitanga",
     shortName: "Maria Pitanga",
-    tag: null,
-    start: "2026-06",
-    end: null,
+    tag: "Freelance",
+    start: "2026-07",
+    end: "2026-11",
     highlight: true,
-    summary: "Sistema próprio de fechamento mensal para as 4 unidades da franquia.",
+    summary: "Sistema de gestão financeira que saiu de MVP para a operação das lojas.",
     bullets: [
-      "Desenvolvimento de sistema web próprio de controle de fechamento mensal (React, TypeScript, Cloudflare Workers e banco D1) para centralizar e padronizar os dados das 4 unidades da franquia.",
+      "Desenvolvimento de um MVP de gerenciamento de finanças, depois expandido com novas funcionalidades e incorporado à operação do negócio.",
+      "Modelagem de lojas, produtos, estoque por lotes, despesas, folha de pagamento e metas.",
+      "Implementação do fechamento mensal com histórico, reabertura controlada e exportação para Excel.",
     ],
   },
   {
@@ -51,11 +46,11 @@ export const experiences: Experience[] = [
     highlight: true,
     summary: "Full stack em C#/.NET e React/TypeScript, do requisito com o cliente à entrega.",
     bullets: [
-      "Atuação presencial com clientes para compreender o uso real do sistema, mapear fluxos de trabalho e coletar requisitos diretos com usuários finais.",
-      "Desenvolvimento do módulo de georreferenciamento fabril, com lógica de coordenadas cartesianas (X, Y, Z) e integração com SQL Server e APIs em C#.",
-      "Implementação completa da funcionalidade de rateio de pagamentos recorrentes, do back-end à interface front-end.",
-      "Refatoração de código legado em jQuery para React/TypeScript, elevando a performance de carregamento em 40%.",
-      "Participação ativa na correção de bugs críticos via Backoffice, garantindo 99,5% de estabilidade operacional.",
+      "Atuação em regime híbrido no desenvolvimento do sistema de gestão da empresa.",
+      "Visitas a empresas parceiras para entender o uso do sistema, mapear fluxos de trabalho e coletar requisitos direto com os usuários finais.",
+      "Desenvolvimento de um módulo completo de georreferenciamento fabril para mapeamento de estoque e produção, com lógica de coordenadas cartesianas (X, Y, Z), PostgreSQL e APIs em C#.",
+      "Implementação do rateio de pagamentos recorrentes, do back-end à interface.",
+      "Migração de código legado em jQuery para componentes React/TypeScript.",
     ],
   },
   {
@@ -69,7 +64,8 @@ export const experiences: Experience[] = [
     highlight: false,
     summary: "Ensinei lógica de programação e Python para turmas de várias idades.",
     bullets: [
-      "Ensino de lógica de programação e Python para diferentes faixas etárias, com foco em didática e comunicação técnica simplificada.",
+      "Ensino de lógica de programação e Python para diferentes faixas etárias.",
+      "Comunicação técnica: explicar conceitos complexos de forma simples e didática, adaptando a linguagem a cada aluno.",
     ],
   },
   {
@@ -84,40 +80,49 @@ export const experiences: Experience[] = [
     summary:
       "Fluxo de caixa, conciliações bancárias e atendimento ao cliente — a base de negócio antes do código.",
     bullets: [
-      "Desenvolvimento de soft skills em resolução de conflitos, comunicação interpessoal e relacionamento com cliente.",
-      "Responsabilidade pela gestão de fluxo de caixa e conciliações bancárias diárias.",
+      "Atendimento ao cliente e resolução de conflitos.",
+      "Transações financeiras e conciliação bancária diária (fluxo de caixa).",
     ],
   },
 ];
 
 export const resumeProjects: ResumeProject[] = [
   {
+    name: "SaaS White-Label de Agendamento para Barbearias",
+    tag: "Responsável",
+    stack: "React, TypeScript, Tailwind CSS, Cloudflare Pages, Cloudflare D1",
+    bullets: [
+      "Plataforma de agendamento white-label, com uma base de código por cliente e caminho de migração para domínio próprio.",
+      "Desenvolvimento e entrega do MVP para a Araujo Barbearia (Crato), com design mobile-first.",
+    ],
+  },
+  {
+    name: "Maria Pitanga — Sistema de Gestão",
+    tag: "Responsável",
+    stack: "Cloudflare Workers, Hono, D1, React, TypeScript",
+    bullets: [
+      "Sistema de gestão para restaurante e açaí.",
+      "Histórico de compras com cálculo automático de preço unitário.",
+      "Auditoria completa do sistema, mapeando 19 problemas para correção.",
+    ],
+  },
+  {
     name: "UpdateNotification Ecosystem",
     tag: "Interno · Box3",
     stack: "C#, .NET, SQLite, React, TypeScript",
     bullets: [
-      "Desenvolvimento de solução completa (API + Client) para gerenciamento de notificações de atualização de software.",
-      "Back-end robusto em C# para controle de versões e disparo inteligente de alertas com logging.",
-      "Interface responsiva para visualização de histórico de releases e status.",
-    ],
-  },
-  {
-    name: "Teste Técnico Box3 — Consumo de API",
-    tag: null,
-    stack: "React, Axios, Tailwind CSS",
-    bullets: [
-      "Aplicação desenvolvida para demonstrar proficiência em chamadas assíncronas, tratamento robusto de erros e consumo de dados externos.",
-      "Implementação de layout responsivo e componentização eficiente para reutilização de código.",
+      "API em C# para controle de versões e disparo de alertas com logging.",
+      "Interface responsiva com histórico de releases e status.",
     ],
   },
   {
     name: "App de Leitura de Códigos de Barras de Pallets/Caixas",
     tag: null,
-    stack: "React, Tailwind CSS, Axios, Responsive Design",
+    stack: "React, TypeScript, Tailwind CSS, Axios",
     bullets: [
-      "Aplicação web para leitura e processamento de códigos de barras e tags RFID de pallets/caixas.",
-      "Compatibilidade com múltiplos dispositivos, como smartphones Android, smartwatches e scanners portáteis.",
-      "Interface otimizada com Tailwind CSS e integração de APIs via Axios para sincronização de dados em tempo real.",
+      "Aplicação web para leitura de códigos de barras e tags RFID.",
+      "Compatível com smartphones Android, smartwatches e scanners portáteis.",
+      "Sincronização de dados em tempo real.",
     ],
   },
 ];
@@ -125,7 +130,7 @@ export const resumeProjects: ResumeProject[] = [
 export const education: Education = {
   degree: "Bacharelado em Sistemas de Informação",
   institution: "Instituto Federal de Ciência e Tecnologia do Ceará (IFCE) — Crato, CE",
-  graduation: "Previsão de formatura: dez/2026",
+  graduation: "Previsão de conclusão: jul/2027",
   note: "Atividade recente: desenvolvimento de TCC focado em Sistema de Georreferenciamento para Monitoramento de Anomalias e Gestão de Zonas de Manejo na Irrigação por Gotejamento da Bananicultura.",
 };
 
@@ -138,5 +143,5 @@ export const competencies = [
 
 export const languages = [
   "Português — nativo",
-  "Inglês — intermediário (boa leitura técnica e escrita de documentações)",
+  "Inglês — intermediário (boa leitura técnica e escrita de documentação)",
 ];

@@ -21,12 +21,12 @@ export const projects: Project[] = [
     id: "geo-fabril",
     name: "geo-fabril",
     experienceId: "box3-software",
-    stack: "C# · .NET · EF Core · SQL Server · React",
-    stackShort: "C# · SQL Server",
+    stack: "C# · .NET · EF Core · PostgreSQL · React",
+    stackShort: "C# · Postgres",
     blurb:
       "Para uma das maiores fabricantes de calçados do Brasil: mapa do armazém em coordenadas X, Y, Z, com cada posição numa grade em React e alerta para pallets em posição inconsistente.",
     mobile: {
-      stack: "C# · .NET · SQL Server · React",
+      stack: "C# · .NET · PostgreSQL · React",
       blurb: "Mapa X, Y, Z do armazém de uma grande fabricante de calçados.",
     },
     github: null,
@@ -86,6 +86,20 @@ export const projects: Project[] = [
       blurb: "O teste técnico que abriu a porta da Box3: chamados com JWT e filtros.",
     },
     github: `${GITHUB}/Teste-frontend-Box3`,
+  },
+  {
+    id: "agenda-barbearia",
+    name: "agenda-barbearia",
+    experienceId: null,
+    stack: "React · TypeScript · Tailwind · Cloudflare Pages · D1",
+    stackShort: "React · D1",
+    blurb:
+      "SaaS white-label de agendamento para barbearias, com uma base de código por cliente e caminho de migração para domínio próprio. MVP mobile-first entregue para a Araujo Barbearia, em Crato.",
+    mobile: {
+      stack: "React · TS · Pages · D1",
+      blurb: "Agendamento white-label para barbearias, MVP entregue em Crato.",
+    },
+    github: null,
   },
   {
     id: "technical-assistance",
