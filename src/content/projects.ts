@@ -88,6 +88,20 @@ export const projects: Project[] = [
     github: `${GITHUB}/Teste-frontend-Box3`,
   },
   {
+    id: "agenda-barbearia",
+    name: "agenda-barbearia",
+    experienceId: null,
+    stack: "React · TypeScript · Tailwind · Cloudflare Pages · D1",
+    stackShort: "React · D1",
+    blurb:
+      "SaaS white-label de agendamento para barbearias, com uma base de código por cliente e caminho de migração para domínio próprio. MVP mobile-first entregue para a Araujo Barbearia, em Crato.",
+    mobile: {
+      stack: "React · TS · Pages · D1",
+      blurb: "Agendamento white-label para barbearias, MVP entregue em Crato.",
+    },
+    github: null,
+  },
+  {
     id: "technical-assistance",
     name: "technical-assistance",
     experienceId: null,
