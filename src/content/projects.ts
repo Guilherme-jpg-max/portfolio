@@ -21,12 +21,12 @@ export const projects: Project[] = [
     id: "geo-fabril",
     name: "geo-fabril",
     experienceId: "box3-software",
-    stack: "C# · .NET · EF Core · SQL Server · React",
-    stackShort: "C# · SQL Server",
+    stack: "C# · .NET · EF Core · PostgreSQL · React",
+    stackShort: "C# · Postgres",
     blurb:
       "Para uma das maiores fabricantes de calçados do Brasil: mapa do armazém em coordenadas X, Y, Z, com cada posição numa grade em React e alerta para pallets em posição inconsistente.",
     mobile: {
-      stack: "C# · .NET · SQL Server · React",
+      stack: "C# · .NET · PostgreSQL · React",
       blurb: "Mapa X, Y, Z do armazém de uma grande fabricante de calçados.",
     },
     github: null,
